@@ -49,3 +49,11 @@ It checks shape, not truth. Before a citation goes into a delivered document, co
 2. Run `check` on each one and fix the structural findings.
 3. Verify each authority against an official source; mark what you could not verify.
 4. Return the document with the corrections inside it (track changes where the format supports it), not as a separate report.
+
+## Working inside the document
+
+- Corrections go into the same file as tracked changes. Never return a second document, and never a separate report in place of the fixes.
+- A comment on a specific passage is anchored to that passage as a comment; general remarks go at the end of the document.
+- Before delivery, open the final file in the word processor and confirm the tracked changes and any required emphasis actually appear there.
+- Cite the correct source and nothing about its versions: if the text follows an amendment, the citation names that amendment, and any missing source is reported separately rather than explained inside the paper.
+- Check every citation against the two references the citation rules rest on: the Israeli Uniform Citation Rules and the Bluebook guide. A citation reviewed against only one of them is not reviewed.
