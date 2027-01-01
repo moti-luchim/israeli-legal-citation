@@ -43,7 +43,17 @@ python3 format_citation.py selftest
 
 ## רישיון / License
 
-MIT — ראו `LICENSE`.
+**גרסה 0.1 (הדמו הקיים):** MIT — ראו `LICENSE`. זכויות שכבר הוענקו לפי רישיון זה אינן משתנות.
+
+### מדיניות רישוי לגרסאות עתידיות / Future releases licensing policy
+
+הגרסה המתקדמת טרם פורסמה. היא מיועדת לשימוש אקדמי ולא־מסחרי בלבד (הוראה, לימוד ומחקר משפטי). כל שימוש מסחרי, שימוש מקצועי בתשלום, שילוב במוצר או בשירות מסחרי, או הפצה מסחרית יחייב אישור מראש ובכתב מאת מתן דהן.
+
+לא יינתן במסגרת הרישיון האקדמי היתר להעתיק או לנצל את המנוע, הקוד, הסקיל, המיפויים, מקרי הבדיקה או הפלטים שלו לצורך אימון, כוונון (fine-tuning), זיקוק, הפקת מערכי אימון או בנייה ושיפור של מודלים ומנועים נגזרים, גם אם הפעילות אינה מסחרית. שימוש רגיל בכלי לצורך הפקת אזכורים במסגרת לימודים ומחקר יישאר מותר.
+
+אימות מקוון, ככל שיופץ, יהיה אופציונלי ובכפוף להרשאות ולתנאי השימוש של כל מקור בנפרד. רישיון למנוע אינו מקנה זכויות במקורות צד שלישי.
+
+**English:** The current v0.1 proof of concept remains governed by its MIT license; this notice does not withdraw rights already granted. Future releases of the advanced engine are intended to be source-available for non-commercial academic use only. Commercial or paid professional use, commercial integration and distribution will require prior written permission from Matan Dahan. The academic license will not authorize AI/ML training, fine-tuning, distillation, training-data generation, or creation or improvement of derivative models or engines using the engine, code, skill, mappings, test cases or outputs, even for non-commercial purposes. Ordinary citation generation for academic study and research is intended to remain permitted. Any online verification will be optional and subject to each external provider’s applicable terms and permissions. The final license will accompany the relevant future release.
 
 ## הבהרה / Notice
 
